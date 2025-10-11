@@ -4,7 +4,9 @@
 
 Kleines Tool, das zu einer Eingabefarbe die Komplementärfarbe und die RGB-Werte ausgibt.
 
-## Lokal ausführen
+## So führst du das Tool lokal aus
+
+Voraussetzung: Java 17 + Maven installiert.
 ```bash
 mvn -q clean package
 java -jar target/panel-exam-color-tool-1.0.0.jar blue
