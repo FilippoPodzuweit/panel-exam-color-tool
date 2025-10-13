@@ -12,7 +12,9 @@ public class ComplementaryService {
             "blue", "orange",
             "orange", "blue",
             "yellow", "purple",
-            "purple", "yellow"
+            "purple", "yellow",
+            "black", "white",
+            "white", "black"
     );
 
     private static final Set<String> SUPPORTED = COMPLEMENTS.keySet();
